@@ -1,0 +1,146 @@
+
+
+/* Tìm kiếm */
+.dropdown-item {
+  font-size: 25px;
+}
+.search {
+  
+  position: relative;
+  display: flex;
+  font-size: 25px;
+}
+.searchTerm {
+  width: 60%;
+  border: 3px solid white;
+  border-right:white;
+  padding: 15px;
+  height: 36px;
+  border-radius: 15px 0 0 15px;
+  outline: none;
+  color: #9DBFAF;
+ 
+}
+.searchTerm:focus{
+  color: black;
+}
+
+.searchButton {
+  width: 50px;
+  height: 36px;
+  border: 1px solid white ;
+  background: white;
+  text-align: center;
+  color:black;
+  border-radius: 0 15px 15px 0;
+  cursor: pointer;
+  font-size: 20px;
+}
+.searchButton:hover{
+  color: #33CCCC;
+}
+.nav-link:hover{
+  color: #99CCFF!important;
+   }
+/* Hãng */
+.hang{
+ padding: 0px 20px;
+}
+.btn{
+  border: 1px solid #33CCCC;
+}
+/* Menu giá */
+
+/* Sản phẩm */
+  .headline{
+    text-align: center;
+  }
+  .h3{
+    font-size: 25px;
+    color: black;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    border: 1px solid #33CCCC;
+    display: inline-block;
+    
+  }
+
+   .product{
+    list-style: none;
+    display:flex;
+    flex-wrap: wrap;
+  }
+  ul.product li{
+    flex-basis: 25%;
+    padding-left: 15px;
+    padding-right:15px;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+  
+  }
+  ul.product li img{
+ 
+    max-width: 100%;
+
+    
+
+  }
+  ul.product li .product-top{
+    position: relative;
+    overflow: hidden;
+
+  }
+  ul.product li .product-top .product-thumb {
+    display: block;
+    
+  }
+  ul.product li .product-top .product-thumb img{
+    display: block;
+  
+  }
+  ul.product li:hover .product-top .product-thumb img{
+    filter: opacity(80%);
+  }
+  ul.product li .product-top a.buy-now{
+    text-transform:uppercase;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    background-color:#33CCCC;
+    color: white;
+    padding: 10px 3px;
+    bottom: -45px;
+    max-width:100%;
+    width: 100%;
+    position: absolute;
+    transition: 0.25s ease-in-out;
+    opacity: 0.85;
+    
+  }
+  ul.product li:hover a.buy-now{
+    bottom: 0px;
+  } 
+  ul.product li .product-info{
+    padding: 10px 0px;
+  }
+  ul.product li .product-info a{
+    display: block;
+    text-decoration: none;
+  }
+  ul.product li .product-info .product-name{
+    padding: 3px 0px;
+  }
+  ul.product li .product-info .product-price{
+   
+    padding: 3px 0px;
+  }
+/* Tin tức */
+  .tt{
+    max-width:100%;
+    width:400px;
+    height:250px;
+  }
+
+a h6:hover{
+    color: blue;
+  }
